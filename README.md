@@ -95,6 +95,10 @@ differs. Publish it with `php artisan vendor:publish --tag=filagora-push-config`
 Extend through documented contracts, events and registries. Anything not documented
 is `@internal`.
 
+Step-by-step guides: [set up web push](docs/set-up-web-push.md),
+[send a push notification](docs/send-a-push-notification.md) and
+[use the built-in alerts and tidy up](docs/use-the-built-in-alerts-and-tidy-up.md).
+
 ## Testing
 
 ```bash
